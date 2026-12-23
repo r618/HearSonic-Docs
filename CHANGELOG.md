@@ -1,5 +1,6 @@
 ## 1.2
 - added more scales - for stronger musical tonality, increase Resonance, Bright and Dry/Wet
+- landscape support (incl. iPhone Duo)
 
 ## 1.1, 1.1.1
 - The new Motion button lets you control Tilt and Warp by moving your device. Use Pin centre to set where the ball rests when the device lies flat.
